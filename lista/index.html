@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Las Talitas — Quesería y Fiambrería · Picadas y Sandwichería · Belgrano</title>
+<meta name="description" content="Las Talitas — Quesería, Fiambrería, Picadas y Sandwichería gourmet en Monroe 1707, Belgrano (CABA). Más de 10 años haciendo las mejores picadas.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --crema:#faf6ef;
+  --crema-2:#f1e9da;
+  --rojo:#9c1f1c;
+  --rojo-osc:#7c1714;
+  --tinta:#2c2622;
+  --gris:#7a716a;
+  --beige:#c89a68;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--crema);color:var(--tinta);line-height:1.6}
+h1,h2,h3,.serif{font-family:'Fraunces',serif;font-weight:600}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.contenedor{max-width:1140px;margin:0 auto;padding:0 24px}
+
+/* Barra de navegación */
+header{position:sticky;top:0;z-index:40;background:rgba(250,246,239,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--crema-2)}
+nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.marca{font-family:'Fraunces',serif;font-size:25px;font-weight:600;color:var(--rojo);line-height:1.1}
+.marca small{display:block;font-family:'Inter';font-size:9px;letter-spacing:3px;color:var(--gris);text-transform:uppercase;margin-top:0}
+.marca-wrap{display:flex;align-items:center}
+.logo-img{height:60px;width:auto;display:block}
+.links{display:flex;gap:30px;align-items:center}
+.links a{font-size:14px;color:var(--tinta);transition:.2s}
+.links a:hover{color:var(--rojo)}
+.btn{display:inline-block;padding:11px 22px;border-radius:40px;font-weight:500;font-size:14px;transition:.2s;cursor:pointer}
+.btn-rojo{background:var(--rojo);color:#fff}
+.btn-rojo:hover{background:var(--rojo-osc)}
+.btn-line{border:1px solid var(--rojo);color:var(--rojo)}
+.btn-line:hover{background:var(--rojo);color:#fff}
+.ig{display:inline-flex;align-items:center;justify-content:center;color:var(--tinta);transition:.2s}
+.ig:hover{color:var(--rojo);transform:scale(1.1)}
+.ig svg{width:23px;height:23px;fill:currentColor;display:block}
+.redes{display:flex;justify-content:center;gap:18px;margin:6px 0 16px}
+.redes .ig{color:var(--rojo)}
+.redes .ig:hover{color:var(--rojo-osc)}
+
+/* Hero */
+.hero{text-align:center;padding:100px 0 80px}
+.hero .pill{display:inline-block;background:var(--crema-2);color:var(--rojo);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:8px 18px;border-radius:30px;margin-bottom:26px;font-weight:500}
+.hero h1{font-size:clamp(44px,8.5vw,82px);line-height:1.02;color:var(--tinta)}
+.hero h1 em{color:var(--rojo);font-style:italic}
+.hero p{max-width:520px;margin:24px auto 36px;color:var(--gris);font-size:18px}
+.hero .acciones{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* Secciones */
+section.bloque{padding:80px 0}
+.titulo{text-align:center;margin-bottom:50px}
+.titulo small{color:var(--rojo);font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:600}
+.titulo h2{font-size:clamp(34px,6vw,54px);color:var(--tinta);margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.card{background:#fff;border:1px solid var(--crema-2);border-radius:18px;overflow:hidden;transition:.25s;box-shadow:0 10px 30px rgba(124,23,20,.05)}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(124,23,20,.12)}
+.card img,.ph{width:100%;height:230px;object-fit:cover;display:block}
+.ph{display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(135deg,var(--crema-2),#e7dcc8)}
+.card .cuerpo{padding:20px 22px 24px}
+.card h3{font-size:24px;color:var(--tinta)}
+.card p{font-size:14px;color:var(--gris);margin-top:6px}
+
+.franja{background:var(--crema-2)}
+
+/* Sub-categorías (Gourmet / Clásicos) */
+.categoria{text-align:center;font-family:'Fraunces',serif;font-size:30px;color:var(--rojo);margin:14px 0 28px}
+.nota{text-align:center;color:var(--gris);font-style:italic;max-width:600px;margin:-12px auto 34px;font-size:15px}
+
+/* Promociones */
+.promo{background:#fff;border:1px solid var(--crema-2);border-radius:18px;padding:26px 24px;box-shadow:0 10px 30px rgba(124,23,20,.05);transition:.25s;display:flex;flex-direction:column}
+.promo:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(124,23,20,.12)}
+.promo .np{width:42px;height:42px;border-radius:50%;background:var(--rojo);color:#fff;font-family:'Fraunces',serif;font-size:21px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.promo ul{list-style:none;margin:0 0 18px;flex:1}
+.promo li{font-size:15px;color:var(--tinta);padding:7px 0;border-bottom:1px dashed var(--crema-2)}
+.promo li:last-child{border-bottom:none}
+.promo li b{font-weight:600}
+.promo li span{color:var(--gris);font-size:13px}
+.promo .precio{font-family:'Fraunces',serif;font-size:27px;color:var(--rojo);line-height:1}
+.promo .precio small{font-family:'Inter';font-size:12px;color:var(--gris);font-weight:400;margin-left:4px}
+
+/* Contacto */
+.contacto-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+.contacto-info{display:flex;flex-direction:column;justify-content:center}
+.dato{display:flex;gap:14px;align-items:flex-start;margin-bottom:24px}
+.dato .ico{font-size:22px;line-height:1.4;flex:none}
+.dato h4{font-family:'Fraunces',serif;font-size:20px;color:var(--tinta);margin-bottom:2px}
+.dato p{color:var(--gris);font-size:15px;margin:0}
+.dato a{color:var(--rojo)}
+.mapa{border-radius:18px;overflow:hidden;border:1px solid var(--crema-2);box-shadow:0 10px 30px rgba(124,23,20,.06);min-height:340px}
+.mapa iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+@media(max-width:760px){.contacto-grid{grid-template-columns:1fr}}
+footer{padding:54px 0;text-align:center;color:var(--gris);font-size:14px}
+footer .marca{margin-bottom:10px;font-size:22px}
+
+/* Botón flotante de WhatsApp */
+.flota{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:50;transition:.15s}
+.flota:hover{transform:scale(1.08)}
+.flota svg{width:34px;height:34px;fill:#fff}
+</style>
+</head>
+<body>
+<header>
+  <nav class="contenedor">
+    <a href="#" class="marca-wrap" aria-label="Las Talitas - inicio">
+      <!-- Cuando tengas el logo, guardalo en esta carpeta como "logo.png" y aparece solo.
+           Si no existe, se muestra el nombre en texto. -->
+      <img src="logo.png" alt="Las Talitas" class="logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <div class="marca" style="display:none">Las Talitas<small>Quesería y Fiambrería</small></div>
+    </a>
+    <div class="links">
+      <a href="#picadas">Picadas</a>
+      <a href="#sandwiches">Sándwiches</a>
+      <a href="#promociones">Promos</a>
+      <a href="#contacto">Contacto</a>
+      <a class="ig" href="https://instagram.com/lastalitasbelgrano" target="_blank" rel="noopener" aria-label="Instagram @lastalitasbelgrano">
+        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.55.22.95.48 1.37.9.42.42.68.82.9 1.37.17.4.36 1 .42 2.2.07 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2a3.7 3.7 0 0 1-.9 1.37c-.42.42-.82.68-1.37.9-.4.17-1 .36-2.2.42-1.3.07-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42a3.7 3.7 0 0 1-1.37-.9 3.7 3.7 0 0 1-.9-1.37c-.17-.4-.36-1-.42-2.2-.07-1.3-.07-1.7-.07-4.9s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.55.48-.95.9-1.37.42-.42.82-.68 1.37-.9.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.07-.9.04-1.4.2-1.7.32-.43.17-.74.37-1.06.7-.32.32-.52.63-.7 1.06-.12.3-.28.8-.32 1.7C4 8.5 4 8.9 4 12s0 3.5.07 4.7c.04.9.2 1.4.32 1.7.17.43.37.74.7 1.06.32.32.63.52 1.06.7.3.12.8.28 1.7.32 1.2.07 1.6.07 4.7.07s3.5 0 4.7-.07c.9-.04 1.4-.2 1.7-.32.43-.17.74-.37 1.06-.7.32-.32.52-.63.7-1.06.12-.3.28-.8.32-1.7.07-1.2.07-1.6.07-4.7s0-3.5-.07-4.7c-.04-.9-.2-1.4-.32-1.7a2.9 2.9 0 0 0-.7-1.06 2.9 2.9 0 0 0-1.06-.7c-.3-.12-.8-.28-1.7-.32C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2zm5.1-3.2a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3z"/></svg>
+      </a>
+      <a class="btn btn-rojo" href="https://wa.me/5491140502133" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero contenedor">
+  <span class="pill">⭐ Más de 10 años en Belgrano</span>
+  <h1>Quesería y <em>Fiambrería</em><br>de Belgrano</h1>
+  <p>Quesería · Fiambrería · Picadas · Sandwichería gourmet. Calidad de barrio, sabor de siempre.</p>
+  <div class="acciones">
+    <a class="btn btn-rojo" href="#picadas">Ver picadas</a>
+    <a class="btn btn-line" href="#sandwiches">Ver sándwiches</a>
+    <a class="btn btn-line" href="https://wa.me/5491140502133" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+  </div>
+</section>
+
+<!-- PICADAS -->
+<section class="bloque contenedor" id="picadas">
+  <div class="titulo"><small>Catálogo</small><h2>Picadas y Tablas</h2></div>
+  <p class="nota">Armamos picadas para <strong>2, 3 o 4 personas</strong> — ¡comen 2, pican 4! Hechas en el día con productos de primerísima calidad.</p>
+  <div class="grid">
+    <div class="card">
+      <img src="combo-picadas.jpg" alt="Combo de picadas">
+      <div class="cuerpo"><h3>Combo de picadas</h3><p>Surtido de fiambres y quesos para compartir.</p></div>
+    </div>
+    <div class="card">
+      <img src="tablita-de-queso.jpg" alt="Tablita de queso">
+      <div class="cuerpo"><h3>Tablita de quesos</h3><p>Selección de quesos con frutos secos.</p></div>
+    </div>
+    <div class="card">
+      <img src="embutidos.jpg" alt="Embutidos">
+      <div class="cuerpo"><h3>Embutidos</h3><p>Los mejores embutidos seleccionados.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SÁNDWICHES -->
+<section class="franja">
+  <div class="bloque contenedor" id="sandwiches">
+    <div class="titulo"><small>Hechos en el momento</small><h2>Sándwiches</h2></div>
+    <p class="nota">Todos se pueden pedir también <strong>tostados</strong>. Armalos a tu gusto con extras: rúcula, tomate, berenjenas, huevo, espárragos, pepinos, ajíes o tomates secos.</p>
+
+    <!-- FOTOS PROVISORIAS de muestra (guardadas en la carpeta).
+         Reemplazá cada src por la foto real del sándwich cuando la tengas. -->
+    <div class="grid">
+      <div class="card"><img src="sand-pavita.jpg" alt="Pavita, queso y rúcula"><div class="cuerpo"><h3>Pavita</h3><p>Pavita, queso y rúcula.</p></div></div>
+      <div class="card"><img src="sand-vegetariano.jpg" alt="Vegetariano"><div class="cuerpo"><h3>Vegetariano</h3><p>Queso, rúcula, tomate, berenjena y espárragos.</p></div></div>
+      <div class="card"><img src="sand-mortadela.jpg" alt="Pastrón"><div class="cuerpo"><h3>Pastrón</h3><p>Pastrón, queso, pepino y mostaza Dijon.</p></div></div>
+      <div class="card"><img src="sand-lomo.jpg" alt="Lomo y Brie"><div class="cuerpo"><h3>Lomo y Brie</h3><p>Lomo, brie y tomates secos.</p></div></div>
+      <div class="card"><img src="sand-italiano.jpg" alt="Salame y queso"><div class="cuerpo"><h3>Salame y Queso</h3><p>El de toda la vida.</p></div></div>
+      <div class="card"><img src="sand-clasico.jpg" alt="Cocido y queso"><div class="cuerpo"><h3>Cocido y Queso</h3><p>Jamón cocido y queso.</p></div></div>
+      <div class="card"><img src="sand-crudo.jpg" alt="Crudo y queso"><div class="cuerpo"><h3>Crudo y Queso</h3><p>Jamón crudo y queso.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMOCIONES -->
+<section class="bloque contenedor" id="promociones">
+  <div class="titulo"><small>Combos</small><h2>Promociones</h2></div>
+  <p class="nota">Combos de fiambres y quesos (250 gr cada producto). Precios en efectivo. <strong>¡Consultá nuestras ofertas del día!</strong></p>
+  <div class="grid">
+    <div class="promo">
+      <span class="np">1</span>
+      <ul>
+        <li>250 gr · Jamón Cocido Natural</li>
+        <li>250 gr · Queso Barra</li>
+      </ul>
+      <div class="precio">$9.650 <small>efectivo</small></div>
+    </div>
+    <div class="promo">
+      <span class="np">2</span>
+      <ul>
+        <li>250 gr · Jamón Crudo</li>
+        <li>250 gr · Queso Barra</li>
+      </ul>
+      <div class="precio">$11.850 <small>efectivo</small></div>
+    </div>
+    <div class="promo">
+      <span class="np">3</span>
+      <ul>
+        <li>250 gr · Salame Milán / Cantimpalo</li>
+        <li>250 gr · Queso Barra</li>
+      </ul>
+      <div class="precio">$8.250 <small>efectivo</small></div>
+    </div>
+    <div class="promo">
+      <span class="np">4</span>
+      <ul>
+        <li>250 gr · Jamón Cocido Natural</li>
+        <li>250 gr · Jamón Crudo</li>
+        <li>250 gr · Queso Barra</li>
+      </ul>
+      <div class="precio">$15.500 <small>efectivo</small></div>
+    </div>
+    <div class="promo">
+      <span class="np">5</span>
+      <ul>
+        <li>250 gr · Jamón Cocido Natural</li>
+        <li>250 gr · Salame Milán / Cantimpalo</li>
+        <li>250 gr · Queso Barra</li>
+      </ul>
+      <div class="precio" style="font-size:20px">Consultá <small>efectivo</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="bloque contenedor" id="contacto">
+  <div class="titulo"><small>Visitanos</small><h2>Contacto y Ubicación</h2></div>
+  <div class="contacto-grid">
+    <div class="contacto-info">
+      <div class="dato">
+        <span class="ico">📍</span>
+        <div><h4>Dirección</h4><p>Monroe 1707, Belgrano<br>Ciudad Autónoma de Buenos Aires</p></div>
+      </div>
+      <div class="dato">
+        <span class="ico">🕒</span>
+        <div><h4>Horarios</h4><p>Lunes a Sábado de 9:00 a 21:00 hs<br>Domingos cerrado</p></div>
+      </div>
+      <div class="dato">
+        <span class="ico">💬</span>
+        <div><h4>WhatsApp</h4><p><a href="https://wa.me/5491140502133" target="_blank" rel="noopener">15 4050-2133</a> — Hacé tu pedido</p></div>
+      </div>
+      <a class="btn btn-rojo" href="https://wa.me/5491140502133" target="_blank" rel="noopener" style="align-self:flex-start;margin-top:6px">Pedir por WhatsApp</a>
+    </div>
+    <div class="mapa">
+      <iframe src="https://maps.google.com/maps?q=Monroe%201707%20Belgrano%20CABA&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de Monroe 1707, Belgrano"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="franja">
+  <div class="contenedor">
+    <div class="marca serif" style="color:var(--rojo)">Las Talitas</div>
+    <div class="redes">
+      <a class="ig" href="https://instagram.com/lastalitasbelgrano" target="_blank" rel="noopener" aria-label="Instagram @lastalitasbelgrano">
+        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.55.22.95.48 1.37.9.42.42.68.82.9 1.37.17.4.36 1 .42 2.2.07 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2a3.7 3.7 0 0 1-.9 1.37c-.42.42-.82.68-1.37.9-.4.17-1 .36-2.2.42-1.3.07-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42a3.7 3.7 0 0 1-1.37-.9 3.7 3.7 0 0 1-.9-1.37c-.17-.4-.36-1-.42-2.2-.07-1.3-.07-1.7-.07-4.9s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.55.48-.95.9-1.37.42-.42.82-.68 1.37-.9.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.07-.9.04-1.4.2-1.7.32-.43.17-.74.37-1.06.7-.32.32-.52.63-.7 1.06-.12.3-.28.8-.32 1.7C4 8.5 4 8.9 4 12s0 3.5.07 4.7c.04.9.2 1.4.32 1.7.17.43.37.74.7 1.06.32.32.63.52 1.06.7.3.12.8.28 1.7.32 1.2.07 1.6.07 4.7.07s3.5 0 4.7-.07c.9-.04 1.4-.2 1.7-.32.43-.17.74-.37 1.06-.7.32-.32.52-.63.7-1.06.12-.3.28-.8.32-1.7.07-1.2.07-1.6.07-4.7s0-3.5-.07-4.7c-.04-.9-.2-1.4-.32-1.7a2.9 2.9 0 0 0-.7-1.06 2.9 2.9 0 0 0-1.06-.7c-.3-.12-.8-.28-1.7-.32C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2zm5.1-3.2a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3z"/></svg>
+      </a>
+      <a href="https://instagram.com/lastalitasbelgrano" target="_blank" rel="noopener" style="color:var(--rojo);font-weight:500;align-self:center">@lastalitasbelgrano</a>
+    </div>
+    📍 Monroe 1707, Belgrano (CABA) · 📱 15 4050-2133<br>
+    <span style="opacity:.7">Quesería y Fiambrería · Picadas y Sandwichería gourmet</span>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="flota" href="https://wa.me/5491140502133" target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8.9-.3.2-.5 0a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c2 .8 2 .5 2.4.5a2.5 2.5 0 0 0 1.7-1.2 2 2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+</body>
+</html>
